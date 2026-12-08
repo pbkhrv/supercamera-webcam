@@ -11,3 +11,4 @@ build/
 *.mp4
 *.mjpeg
 *.bin
+!tests/data/*.bin

@@ -9,7 +9,7 @@ description = "Use the Geek szitman \"supercamera\" USB endoscope (0329:2022, Su
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 authors = [{ name = "Peter Bakhirev" }]
 keywords = ["endoscope", "borescope", "supercamera", "geek szitman", "useeplus",
             "webcam", "v4l2loopback", "libusb", "0329:2022"]

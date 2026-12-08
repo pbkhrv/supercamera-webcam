@@ -29,7 +29,7 @@ The full protocol is in [PROTOCOL.md](PROTOCOL.md).
 
 ## Install
 
-Requires Python 3.9+ and libusb (preinstalled on most Linux distributions; `brew install libusb`
+Requires Python 3.10+ and libusb (preinstalled on most Linux distributions; `brew install libusb`
 on macOS).
 
 ```sh
