@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+dist/
+build/
+.pytest_cache/
+# camera output; never commit pictures
+*.jpg
+*.jpeg
+*.mp4
+*.mjpeg
+*.bin

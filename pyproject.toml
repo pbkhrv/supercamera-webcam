@@ -1,0 +1,49 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "supercamera-webcam"
+dynamic = ["version"]
+description = "Use the Geek szitman \"supercamera\" USB endoscope (0329:2022, Sup-Anesok / UseePlus app) as a webcam on Linux and macOS"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [{ name = "Peter Bakhirev" }]
+keywords = ["endoscope", "borescope", "supercamera", "geek szitman", "useeplus",
+            "webcam", "v4l2loopback", "libusb", "0329:2022"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Video :: Capture",
+    "Topic :: System :: Hardware :: Universal Serial Bus (USB)",
+]
+dependencies = [
+    "libusb1>=3.0",
+    "numpy",
+    "opencv-python",
+]
+
+[project.optional-dependencies]
+webcam = ["pyvirtualcam>=0.11"]
+test = ["pytest"]
+
+[project.scripts]
+supercamera-webcam = "supercamera_webcam.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/pbkhrv/supercamera-webcam"
+Issues = "https://github.com/pbkhrv/supercamera-webcam/issues"
+
+[tool.hatch.version]
+path = "src/supercamera_webcam/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/supercamera_webcam"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

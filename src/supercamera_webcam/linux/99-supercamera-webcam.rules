@@ -1,0 +1,5 @@
+# Geek szitman "supercamera" USB endoscope (0329:2022; 2ce3:3828 reportedly the same):
+# let the logged-in user open it without sudo, and start the user's webcam bridge
+# (systemd --user unit supercamera-webcam.service) when it's plugged in.
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="0329", ATTR{idProduct}=="2022", MODE="0660", TAG+="uaccess", TAG+="systemd", ENV{SYSTEMD_USER_WANTS}+="supercamera-webcam.service"
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="2ce3", ATTR{idProduct}=="3828", MODE="0660", TAG+="uaccess", TAG+="systemd", ENV{SYSTEMD_USER_WANTS}+="supercamera-webcam.service"

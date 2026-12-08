@@ -1,0 +1,18 @@
+[Unit]
+Description=USB endoscope as a webcam on /dev/video42 (supercamera-webcam)
+Documentation=https://github.com/pbkhrv/supercamera-webcam
+# Be feeding /dev/video42 before WirePlumber probes it, or PipeWire apps
+# (Firefox, GNOME Camera, Flatpaks) will think it's an output device.
+Before=wireplumber.service
+
+[Service]
+Type=notify
+ExecStart=@EXEC@ -m supercamera_webcam webcam --device /dev/video42
+Restart=on-failure
+RestartSec=3
+# 143 = clean shutdown on SIGTERM (systemctl stop)
+SuccessExitStatus=143
+TimeoutStopSec=5
+
+[Install]
+WantedBy=default.target
