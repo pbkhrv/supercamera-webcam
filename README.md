@@ -3,6 +3,10 @@
 Use the cheap **Geek szitman "supercamera" USB endoscope** as a normal webcam, and take full-quality
 stills, without the phone app.
 
+![Endoscope video of the camera's own box, held in a hand](docs/demo.webp)
+
+*Recorded from the webcam with guvcview, shown at real speed (640x480, 20 fps).*
+
 These cameras are sold under many names as "industrial endoscope", "borescope" or "inspection camera"
 (e.g. model **W400**) and come with the **Sup-Anesok** or **UseePlus** Android/iOS app. On a computer
 they show up as:
